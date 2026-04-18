@@ -1,7 +1,7 @@
 {
 	"booleanSettings":
 	{
-		"EBooleanSettingId::AutoHideHealthbar": false,
+		"EBooleanSettingId::AutoHideHealthbar": true,
 		"EBooleanSettingId::ChangeEnemyColorOnHit": false,
 		"EBooleanSettingId::ChangeEnemyColorOnLookAt": false,
 		"EBooleanSettingId::DeathCamSpin": true,
@@ -28,7 +28,7 @@
 		"EBooleanSettingId::PauseOnLossOfFocus": true,
 		"EBooleanSettingId::PredictEnemy": false,
 		"EBooleanSettingId::SaveStatistics": true,
-		"EBooleanSettingId::ShowBotProfileOnHealthbar": true,
+		"EBooleanSettingId::ShowBotProfileOnHealthbar": false,
 		"EBooleanSettingId::ShowHealthBars": true,
 		"EBooleanSettingId::ShowInfoBars": false,
 		"EBooleanSettingId::ShowSessionBestOnHighScoreBar": false,
